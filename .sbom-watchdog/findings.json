@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T18:23:15Z",
+  "generated_at": "2026-12-11T19:43:31Z",
   "tooling": {
     "syft": "1.51.0",
     "grype": "0.117.0",
-    "grype_db_built": "2026-12-10T06:26:23Z",
+    "grype_db_built": "2026-12-11T06:24:32Z",
     "grype_db_schema_version": "v6.1.10"
   },
   "findings": {}
